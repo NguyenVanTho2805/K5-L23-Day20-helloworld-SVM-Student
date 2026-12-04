@@ -24,6 +24,8 @@ Clip theo `submission/session.md`: overlap `clip_086`; riêng `clip_024`, `clip_
 | `gold_report.md`, `decision.md` | F1 so team-gold, luật quyết định, memo ⏸ Hold | `svmlab.gold_compare` |
 | `prelabel/`, `prelabel_report.md` | pre-label yolo11n cho clip_158 và bản đã sửa | `svmlab.prelabel_acceptance` + nhận xét |
 | `present.pdf` | 5 slide theo khuôn ở `lab/AGENTS.md` | từ các số ở trên |
+| `clip_metadata.csv` | nguồn, giấy phép, điểm cắt của 9 clip được giao | bản sao của `submission/clip_metadata.csv` |
+| `HUONG_DAN_DOC.md` | thứ tự đọc, câu hỏi tự kiểm, chỗ bộ mẫu khác bài nộp thật | viết tay |
 
 ## Giới hạn
 
