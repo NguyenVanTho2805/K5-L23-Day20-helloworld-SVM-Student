@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>401</id>
+      <name>HELLOWORLD_clip_158_model</name>
+      <size>50</size>
+      <mode>interpolation</mode>
+      <original_size><width>1280</width><height>720</height></original_size>
+      <source>clip_158.mp4</source>
+    </task>
+  </meta>
+  <track id="0" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="739.20" ytl="387.80" xbr="758.30" ybr="411.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="738.60" ytl="387.00" xbr="758.70" ybr="411.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="738.40" ytl="386.80" xbr="758.90" ybr="411.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="738.10" ytl="386.70" xbr="759.00" ybr="411.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="737.50" ytl="387.10" xbr="759.30" ybr="412.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="738.00" ytl="386.60" xbr="759.60" ybr="412.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="738.90" ytl="386.10" xbr="759.70" ybr="411.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="738.50" ytl="386.80" xbr="760.00" ybr="409.80" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="738.90" ytl="386.90" xbr="759.80" ybr="412.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="738.90" ytl="386.60" xbr="760.30" ybr="410.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="10" outside="1" occluded="0" keyframe="1" xtl="738.90" ytl="386.60" xbr="760.30" ybr="410.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="738.30" ytl="385.40" xbr="762.00" ybr="412.80" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="738.20" ytl="385.50" xbr="762.30" ybr="412.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="738.30" ytl="385.40" xbr="762.10" ybr="412.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="14" outside="1" occluded="0" keyframe="1" xtl="738.30" ytl="385.40" xbr="762.10" ybr="412.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="1" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="715.50" ytl="372.00" xbr="728.70" ybr="396.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="715.00" ytl="371.10" xbr="728.40" ybr="394.80" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="715.00" ytl="371.20" xbr="728.60" ybr="395.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="714.70" ytl="370.70" xbr="728.70" ybr="395.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="715.00" ytl="372.10" xbr="729.00" ybr="395.10" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="714.50" ytl="371.90" xbr="729.00" ybr="394.40" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="714.60" ytl="370.00" xbr="728.90" ybr="394.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="715.30" ytl="371.90" xbr="729.00" ybr="395.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="716.10" ytl="371.90" xbr="729.10" ybr="395.40" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="715.60" ytl="371.70" xbr="729.00" ybr="394.50" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="10" outside="1" occluded="0" keyframe="1" xtl="715.60" ytl="371.70" xbr="729.00" ybr="394.50" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="2" label="traffic_light" source="manual">
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="412.20" ytl="363.70" xbr="437.00" ybr="386.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="4" outside="1" occluded="0" keyframe="1" xtl="412.20" ytl="363.70" xbr="437.00" ybr="386.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="412.40" ytl="363.50" xbr="437.00" ybr="386.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="412.60" ytl="363.50" xbr="437.20" ybr="386.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="8" outside="1" occluded="0" keyframe="1" xtl="412.60" ytl="363.50" xbr="437.20" ybr="386.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="3" label="traffic_light" source="manual">
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="714.40" ytl="337.50" xbr="727.70" ybr="368.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="710.30" ytl="340.90" xbr="729.40" ybr="394.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="6" outside="1" occluded="0" keyframe="1" xtl="710.30" ytl="340.90" xbr="729.40" ybr="394.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="714.10" ytl="338.40" xbr="729.50" ybr="394.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="714.50" ytl="349.10" xbr="729.20" ybr="395.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="714.80" ytl="338.20" xbr="729.60" ybr="394.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="10" outside="1" occluded="0" keyframe="1" xtl="714.80" ytl="338.20" xbr="729.60" ybr="394.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="4" label="traffic_light" source="manual">
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="714.80" ytl="346.40" xbr="727.20" ybr="362.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="6" outside="1" occluded="0" keyframe="1" xtl="714.80" ytl="346.40" xbr="727.20" ybr="362.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="716.30" ytl="349.00" xbr="728.50" ybr="363.40" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="716.80" ytl="345.80" xbr="728.00" ybr="363.10" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="716.80" ytl="349.50" xbr="728.60" ybr="363.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="10" outside="1" occluded="0" keyframe="1" xtl="716.80" ytl="349.50" xbr="728.60" ybr="363.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="5" label="traffic_light" source="manual">
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="718.90" ytl="392.60" xbr="729.20" ybr="409.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="17" outside="1" occluded="0" keyframe="1" xtl="718.90" ytl="392.60" xbr="729.20" ybr="409.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="719.80" ytl="393.90" xbr="730.10" ybr="409.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="20" outside="0" occluded="0" keyframe="1" xtl="720.00" ytl="394.40" xbr="730.40" ybr="408.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="21" outside="1" occluded="0" keyframe="1" xtl="720.00" ytl="394.40" xbr="730.40" ybr="408.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="6" label="traffic_light" source="manual">
+    <box frame="22" outside="0" occluded="0" keyframe="1" xtl="739.00" ytl="386.50" xbr="763.30" ybr="413.40" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="23" outside="0" occluded="0" keyframe="1" xtl="739.50" ytl="386.50" xbr="763.50" ybr="413.50" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="24" outside="1" occluded="0" keyframe="1" xtl="739.50" ytl="386.50" xbr="763.50" ybr="413.50" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="25" outside="0" occluded="0" keyframe="1" xtl="739.60" ytl="386.20" xbr="763.60" ybr="413.20" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="26" outside="0" occluded="0" keyframe="1" xtl="739.90" ytl="386.40" xbr="763.60" ybr="412.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="27" outside="0" occluded="0" keyframe="1" xtl="740.20" ytl="385.90" xbr="763.70" ybr="412.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="28" outside="0" occluded="0" keyframe="1" xtl="740.50" ytl="385.50" xbr="764.60" ybr="411.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="29" outside="0" occluded="0" keyframe="1" xtl="741.60" ytl="384.30" xbr="765.00" ybr="412.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="30" outside="1" occluded="0" keyframe="1" xtl="741.60" ytl="384.30" xbr="765.00" ybr="412.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="32" outside="0" occluded="0" keyframe="1" xtl="742.00" ytl="383.90" xbr="766.80" ybr="410.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="33" outside="1" occluded="0" keyframe="1" xtl="742.00" ytl="383.90" xbr="766.80" ybr="410.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="7" label="traffic_light" source="manual">
+    <box frame="29" outside="0" occluded="0" keyframe="1" xtl="719.30" ytl="391.10" xbr="731.00" ybr="410.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="30" outside="0" occluded="0" keyframe="1" xtl="720.10" ytl="391.20" xbr="731.40" ybr="409.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="31" outside="0" occluded="0" keyframe="1" xtl="720.90" ytl="390.10" xbr="732.20" ybr="408.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="32" outside="0" occluded="0" keyframe="1" xtl="721.00" ytl="389.30" xbr="732.50" ybr="407.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="33" outside="0" occluded="0" keyframe="1" xtl="721.80" ytl="390.50" xbr="732.40" ybr="407.30" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="34" outside="0" occluded="0" keyframe="1" xtl="722.10" ytl="390.20" xbr="733.70" ybr="407.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="35" outside="1" occluded="0" keyframe="1" xtl="722.10" ytl="390.20" xbr="733.70" ybr="407.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="8" label="traffic_light" source="manual">
+    <box frame="34" outside="0" occluded="0" keyframe="1" xtl="144.20" ytl="351.40" xbr="161.90" ybr="402.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="35" outside="0" occluded="0" keyframe="1" xtl="141.40" ytl="349.00" xbr="159.70" ybr="399.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="36" outside="1" occluded="0" keyframe="1" xtl="141.40" ytl="349.00" xbr="159.70" ybr="399.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="37" outside="0" occluded="0" keyframe="1" xtl="135.50" ytl="347.50" xbr="153.60" ybr="404.10" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="38" outside="0" occluded="0" keyframe="1" xtl="133.60" ytl="348.00" xbr="149.50" ybr="397.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="39" outside="1" occluded="0" keyframe="1" xtl="133.60" ytl="348.00" xbr="149.50" ybr="397.70" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="9" label="traffic_light" source="manual">
+    <box frame="40" outside="0" occluded="0" keyframe="1" xtl="729.00" ytl="379.20" xbr="745.80" ybr="403.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="41" outside="1" occluded="0" keyframe="1" xtl="729.00" ytl="379.20" xbr="745.80" ybr="403.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="43" outside="0" occluded="0" keyframe="1" xtl="735.60" ytl="384.20" xbr="746.10" ybr="396.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="44" outside="0" occluded="0" keyframe="1" xtl="736.60" ytl="381.40" xbr="748.00" ybr="395.90" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="45" outside="0" occluded="0" keyframe="1" xtl="738.60" ytl="382.10" xbr="749.10" ybr="395.10" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="46" outside="0" occluded="0" keyframe="1" xtl="741.30" ytl="382.30" xbr="751.80" ybr="394.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="47" outside="0" occluded="0" keyframe="1" xtl="742.80" ytl="379.00" xbr="754.70" ybr="394.00" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="48" outside="0" occluded="0" keyframe="1" xtl="745.70" ytl="379.40" xbr="757.30" ybr="393.80" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="49" outside="0" occluded="0" keyframe="1" xtl="747.20" ytl="374.80" xbr="759.60" ybr="393.80" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+  <track id="10" label="traffic_light" source="manual">
+    <box frame="43" outside="0" occluded="0" keyframe="1" xtl="733.60" ytl="307.60" xbr="745.90" ybr="363.40" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="44" outside="1" occluded="0" keyframe="1" xtl="733.60" ytl="307.60" xbr="745.90" ybr="363.40" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="45" outside="0" occluded="0" keyframe="1" xtl="736.80" ytl="323.40" xbr="749.30" ybr="358.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="46" outside="1" occluded="0" keyframe="1" xtl="736.80" ytl="323.40" xbr="749.30" ybr="358.60" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="47" outside="0" occluded="0" keyframe="1" xtl="742.00" ytl="325.70" xbr="754.40" ybr="356.40" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="48" outside="0" occluded="0" keyframe="1" xtl="742.50" ytl="323.00" xbr="756.50" ybr="355.50" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+    <box frame="49" outside="1" occluded="0" keyframe="1" xtl="742.50" ytl="323.00" xbr="756.50" ybr="355.50" z_order="0">
+      <attribute name="type">vehicle</attribute>
+      <attribute name="color">unknown</attribute>
+    </box>
+  </track>
+</annotations>
