@@ -45,11 +45,11 @@ from xml.sax.saxutils import escape
 import cv2
 import numpy as np
 
-ROOT = Path("D:/AIA/day20")
+REPO = Path(__file__).resolve().parent.parent
+ROOT = REPO / "data"
 FRAMES = ROOT / "work" / "frames"
 RENDERS = ROOT / "work" / "renders"
 PROPOSALS = ROOT / "work" / "proposals"
-REPO = ROOT / "repo"
 sys.path.insert(0, str(REPO))
 from svmlab import taxonomy  # noqa: E402
 
@@ -296,8 +296,8 @@ def to_xml(spec: dict, all_keyframes: bool = False, task_name: str | None = None
         kfs = set(track_keyframes(t, all_keyframes))
         lines.append(f'  <track id="{i}" label="{t["label"]}" source="manual">')
         for f in range(int(t["first"]), int(t["last"]) + 2):
-            if f in kfs:
-                lines.append(_shape_xml(t, f, geo[f], True, False, in_ranges(f, t.get("occluded"))))
+            if f in geo:  # every visible frame is written, the way a CVAT for video 1.1 export lists them
+                lines.append(_shape_xml(t, f, geo[f], f in kfs, False, in_ranges(f, t.get("occluded"))))
             elif f not in geo and f < N_FRAMES and (f - 1) in geo:
                 # first hidden frame after a visible one, or the frame after `last`: close the track
                 lines.append(_shape_xml(t, f, geo[f - 1], True, True, False))

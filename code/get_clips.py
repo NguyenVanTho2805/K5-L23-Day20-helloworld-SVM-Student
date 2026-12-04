@@ -24,13 +24,13 @@ from pathlib import Path
 import cv2
 import imageio_ffmpeg
 
-ROOT = Path(__file__).resolve().parent.parent          # D:/AIA/day20
-REPO = ROOT / "repo"
+REPO = Path(__file__).resolve().parent.parent
+ROOT = REPO / "data"
 sys.path.insert(0, str(REPO))
 from svmlab import make_clips  # noqa: E402
 
-RAW = ROOT / "data" / "raw"
-CLIPS = REPO / "data" / "clips"
+RAW = ROOT / "raw"
+CLIPS = ROOT / "clips"
 LOG = ROOT / "work" / "get_clips_log.json"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 SECTION_S = 11  # one second of margin past the 10 s clip
